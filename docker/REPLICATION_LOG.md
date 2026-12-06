@@ -123,7 +123,8 @@ error to the 1 m goal 2.0-2.5 cm, no NaNs, no node crashes.
 ## How to reproduce
 
 ```bash
-cd /data/ecervera/OSRR/IROS/2026/repos/GTLIDAR__aclm_workspace
+git clone --recurse-submodules -b osrr-replication https://github.com/OpenSourceRoboticsRepos/GTLIDAR__aclm_workspace.git
+cd GTLIDAR__aclm_workspace
 git submodule update --init --recursive           # only needed for the upstream build
 # (a) prebuilt base (default)
 docker pull pengyuanshu/aclm:noetic-v1
