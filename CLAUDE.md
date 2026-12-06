@@ -63,3 +63,10 @@ First start of each node generates CppADCodeGen libraries in `src/ocs2_multi_rob
   `run_scenario.bash` (headless copy of the upstream launch without RViz/GaitCommandNode, roscore on port
   `ROS_PORT`=11582) and `scenario_monitor.py` (publishes trot + a goal 1 m ahead, records tracking /
   formation errors). Prints a table, speedups and `[demo] RESULT: PASS|FAIL`.
+
+<!-- osrr-prebuilt-image -->
+- Prebuilt image (instead of building): the fork's GitHub Actions workflow (`.github/workflows/osrr-docker.yml`)
+  builds this Dockerfile on every push to `osrr-replication` and publishes it as a public package (linux/amd64):
+  `docker pull ghcr.io/opensourceroboticsrepos/gtlidar__aclm_workspace:demo`
+  `docker tag ghcr.io/opensourceroboticsrepos/gtlidar__aclm_workspace:demo osrr/gtlidar__aclm_workspace:demo`
+  then use the same `docker run` command as above. The demo itself still runs locally (data/GPU as noted above).
